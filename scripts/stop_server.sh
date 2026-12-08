@@ -1,9 +1,9 @@
 #!/bin/bash
-# Add this at the top of your script to make it exit immediately if any command fails
+# Exit immediately if any command fails
 set -e
 
-# Your intentional error
-sudo systemctl stop httpd.service  # Misspelled command will now cause script to exit with non-zero status
+# Stop Apache HTTPD
+sudo systemctl stop httpd.service
 
-# To be extra sure, we can also add an explicit exit code
-exit 1
+# Stop Tomcat
+sudo systemctl stop tomcat.service

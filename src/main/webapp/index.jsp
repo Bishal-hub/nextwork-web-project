@@ -12,10 +12,6 @@
 
 <p>If you see this line, that means your latest changes are automatically deployed into production by CodePipeline!</p>
 
-<p>This is a simple test to check the pipeline.</p>
-
-<p>Let's see if this line is visible in the production environment.</p>
-
 </body>
 
 </html>

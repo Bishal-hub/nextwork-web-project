@@ -14,4 +14,8 @@ if pgrep -f "tomcat" > /dev/null; then
     fi
 fi
 
+# Remove stale exploded WAR directory and compiled JSP cache
+sudo rm -rf /usr/share/tomcat/webapps/nextwork-web-project
+sudo rm -rf /usr/share/tomcat/work/Catalina/localhost/*
+
 exit 0
